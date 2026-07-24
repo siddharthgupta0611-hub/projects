@@ -1,0 +1,4 @@
+SpeechRecognition==3.10.4
+pyttsx3==2.90
+Wikipedia-API==0.6.0
+PyAudio==0.2.14
